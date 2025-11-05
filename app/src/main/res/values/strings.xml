@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">My City</string>
+
+    <string name="category_coffee_shops">Cafeterías</string>
+    <string name="category_parks">Parques</string>
+
+    <string name="coffee_shop_1_title">Café Estrella</string>
+    <string name="coffee_shop_1_details">El mejor café de grano de la ciudad, abierto 24/7.</string>
+    <string name="coffee_shop_2_title">El Gato Negro</string>
+    <string name="coffee_shop_2_details">Un lugar tranquilo para leer un libro y disfrutar de un postre.</string>
+
+    <string name="park_1_title">Parque Central</string>
+    <string name="park_1_details">Ideal para picnics y paseos en bote. Tiene una gran laguna.</string>
+    <string name="park_2_title">Bosque de Pinos</string>
+    <string name="park_2_details">Perfecto para correr y hacer senderismo. Se admiten mascotas.</string>
+
+</resources>
